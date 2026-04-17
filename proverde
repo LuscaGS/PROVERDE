@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>PROVERDE</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #dfeff2;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #4CAF50, #66bb6a);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin: 5px 0 0;
+        }
+
+        /* MENU */
+        nav {
+            background-color: #388e3c;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            padding: 8px 12px;
+            border-radius: 5px;
+            background-color: #2e7d32;
+        }
+
+        nav a:hover {
+            background-color: #1b5e20;
+        }
+
+        /* CONTAINER */
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        /* CARDS */
+        .card {
+            background-color: #b2dfdb;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        /* DESTAQUE */
+        .highlight {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        /* GALERIA */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .galeria img {
+            width: 180px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* GRAFICO SIMPLES */
+        .grafico {
+            display: flex;
+            gap: 20px;
+            align-items: flex-end;
+            height: 150px;
+        }
+
+        .barra {
+            width: 40px;
+            background-color: #4CAF50;
+            text-align: center;
+            color: white;
+        }
+
+        .barra span {
+            display: block;
+            margin-top: -20px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PROVERDE</h1>
+    <p>Projeto de Reflorestamento Sustentável</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre Nós</a>
+    <a href="#software">Nosso Software</a>
+    <a href="#contribua">Contribua</a>
+    <a href="#contato">Contato</a>
+    <a href="#faq">FAQ</a>
+</nav>
+
+<div class="container">
+
+    <!-- SOBRE -->
+    <div class="card" id="sobre">
+        <h2>Sobre</h2>
+
+        <p>
+            A PROVERDE é uma organização voltada à recuperação ambiental por meio de práticas de reflorestamento sustentável e uso de tecnologia.
+        </p>
+
+        <p>
+            Nosso propósito é restaurar áreas degradadas, promover o equilíbrio dos ecossistemas e contribuir ativamente no combate às mudanças climáticas.
+        </p>
+
+        <p>
+            Atuamos em diferentes biomas brasileiros, desenvolvendo projetos que integram preservação ambiental, inovação e impacto social.
+        </p>
+
+        <p>
+            Acreditamos que a conscientização e o engajamento da sociedade são fundamentais para construir um futuro mais verde e sustentável.
+        </p>
+
+        <p>
+            Por meio de parcerias com voluntários, empresas e instituições, buscamos ampliar o alcance de nossas ações e gerar resultados reais e mensuráveis para o meio ambiente.
+        </p>
+    </div>
+
+    <!-- SOBRE NÓS -->
+    <div class="card highlight">
+        <div>
+            <h2>Sobre Nós</h2>
+
+            <p>
+                Fundada em 2012, a PROVERDE é uma organização dedicada à recuperação de áreas degradadas por meio do reflorestamento sustentável e do uso de tecnologia ambiental.
+            </p>
+
+            <p>
+                Ao longo dos anos, já realizamos mais de <strong>120 projetos ambientais</strong> em diferentes regiões do Brasil.
+            </p>
+
+            <p>
+                Contamos com uma rede de mais de <strong>3.500 voluntários ativos</strong>.
+            </p>
+
+            <p>
+                Já foram plantadas mais de <strong>1,8 milhão de árvores</strong>, contribuindo diretamente para a recuperação do meio ambiente.
+            </p>
+        </div>
+
+        <div class="galeria">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="plantio">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="plantio">
+            <img src="https://images.unsplash.com/photo-1492496913980-501348b61469" alt="floresta">
+            <img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1" alt="natureza">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="árvores">
+        </div>
+    </div>
+
+    <!-- PROJETOS -->
+    <div class="card">
+    <h2>Projetos</h2>
+
+    <p><strong>🌳 Reflorestamento da Mata Atlântica</strong></p>
+    <p>
+        Projeto focado na recuperação de áreas degradadas de um dos biomas mais ameaçados do Brasil.
+        A iniciativa busca restaurar a biodiversidade local, proteger nascentes e contribuir para o equilíbrio climático da região.
+    </p>
+
+    <p><strong>🌿 Reflorestamento do Pantanal</strong></p>
+    <p>
+        Voltado para a regeneração de áreas afetadas por queimadas e degradação ambiental,
+        este projeto atua no plantio de espécies nativas e no monitoramento da fauna e flora,
+        ajudando na recuperação de um dos ecossistemas mais ricos do planeta.
+    </p>
+
+    <p><strong>🌎 Reflorestamento da Amazônia</strong></p>
+    <p>
+        Iniciativa de grande escala que promove o plantio de árvores em áreas desmatadas,
+        com foco na preservação da floresta amazônica e na redução dos impactos do desmatamento ilegal.
+        O projeto também envolve comunidades locais, gerando renda e conscientização ambiental.
+    </p>
+</div>
+
+    <!-- SOFTWARE -->
+    <div class="card" id="software">
+        <h2>Nosso Software</h2>
+        <p>
+    Desenvolvemos uma plataforma tecnológica voltada ao monitoramento inteligente de reflorestamento.
+    O sistema utiliza dados em tempo real para acompanhar o desenvolvimento das árvores, condições do solo e indicadores ambientais das áreas recuperadas.
+</p>
+
+<p>
+    Através de dashboards interativos, é possível visualizar métricas como crescimento das espécies, taxa de sobrevivência e impacto ambiental ao longo do tempo.
+    Isso permite uma gestão mais eficiente dos projetos e tomada de decisões baseada em dados.
+</p>
+
+<p>
+    Além disso, o software integra informações de campo com relatórios automatizados, facilitando o acompanhamento por equipes técnicas, parceiros e apoiadores do projeto.
+</p>
+
+        <div class="grafico">
+            <div class="barra" style="height: 80px;"><span>2020</span></div>
+            <div class="barra" style="height: 100px;"><span>2021</span></div>
+            <div class="barra" style="height: 60px;"><span>2022</span></div>
+            <div class="barra" style="height: 120px;"><span>2023</span></div>
+        </div>
+    </div>
+
+    <!-- CONTATO -->
+    <div class="card" id="contato">
+        <h2>Contato</h2>
+        <p>Email: proverde@gmail.com</p>
+        <p>Telefone: (11) 99999-9999</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2023 PROVERDE</p>
+</footer>
+
+</body>
+</html>
