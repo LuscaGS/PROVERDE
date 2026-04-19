@@ -90,7 +90,7 @@ Este projeto é um **mockup acadêmico**, com dados fictícios, desenvolvido par
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Lucas Garcia**
+Desenvolvido por **Equipe do 1° Semestre de Desenvolvimento de Software Multiplataforma**
 
 ---
 
